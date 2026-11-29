@@ -5,11 +5,11 @@ description: 在 Windows x64 上使用 BENCHUP 处理用户指定的研究数据
 
 读取本说明后使用编译安装器连接本地科研运行程序，无需预装 Python。
 
-从官网最新清单读取 `installer.download_url` 和 `installer.sha256`，下载并核对后运行。Gitee 仓库如提供同名安装器，也须与清单校验一致；出现需要登录的提示时，使用清单中的 GitHub 地址。GitHub 最新小型安装器入口：
+当前为 **BENCHUP Agent Skill 3.0.98 联网组件安装**。从 https://benchup.cn/api/public/installation/skill/latest 读取清单，确认 `schema=benchup-component-install.v1`、`product=skill`、`version=3.0.98`，按 `installer.download_url`、`installer.file_size` 和 `installer.sha256` 下载、核对 `BENCHUP-SkillInstall.exe`。Gitee若提供同名文件，也必须逐字节符合该清单；Gitee需要登录时可用清单内GitHub地址。
 
-https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.97/BENCHUP-SkillInstall.exe
+当前GitHub安装器入口：https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.98/BENCHUP-SkillInstall.exe
 
-官网版本清单为 https://benchup.cn/api/public/installation/skill/latest 。其中 `installer.download_url` 与 `installer.sha256` 用于下载和核对最新小安装器。当前 Skill 发布为 3.0.97；安装器先校验已发布的基础运行组件，再应用小型编译差异更新，并逐文件核对最终程序。大运行组件只在首次安装时按需下载，官网不传输组件文件；不发布新的大型整包。首次安装请按真实下载进度等待，不要并发安装。
+安装器核验并取得编译应用、共用CLI和Skill专用研究Agent，保留本版原生运行功能；每个公开自研资产不超过40 MiB，不是旧完整包切片。Python、Node和锁定wheel从官方来源/PyPI获取；首次RAR导入按需获取官方7-Zip，首次论文排版按需安装LaTeX。无需预装系统Python。小exe不代表首次总量，功能组件、运行环境、解压和缓存仍可能为GB级。官网提供清单与下载跳转，新流程不再依赖旧完整基础包或差异更新。按真实进度等待，不并发安装；清单未更新或SHA不符时准确报告，不回退旧包。
 
 已有任务先查询状态，任务运行中不要执行 update；等停止后更新，保留原项目、成果与断点。更新前从最新清单重新下载小型安装器，不沿用旧安装器。研究程序没有随本仓库提供源代码。
 
