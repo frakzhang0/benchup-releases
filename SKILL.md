@@ -5,7 +5,7 @@ description: 在 Windows x64 上使用 BENCHUP 处理用户指定的研究数据
 
 读取本说明后使用编译安装器连接本地科研运行程序，无需预装 Python。
 
-当前为 **BENCHUP Agent Skill 3.0.98 联网组件安装**。从 https://benchup.cn/api/public/installation/skill/latest 读取清单，确认 `schema=benchup-component-install.v1`、`product=skill`、`version=3.0.98`，按 `installer.download_url`、`installer.file_size` 和 `installer.sha256` 下载、核对 `BENCHUP-SkillInstall.exe`。Gitee若提供同名文件，也必须逐字节符合该清单；Gitee需要登录时可用清单内GitHub地址。
+当前为 **BENCHUP Agent Skill 3.0.98 联网组件安装**。从 https://benchup.cn/api/public/installation/skill/latest 读取清单，确认 `schema=benchup-component-install.v1`、`product=skill`、`version=3.0.98`，默认使用 `installer.download_sources.gitee` 的 `download_url`、`file_size` 和 `sha256` 下载并核验；选择 GitHub 时使用 `installer.download_sources.github`。两套 PowerShell 下载命令见 INSTALL_PROMPTS.md。
 
 当前GitHub安装器入口：https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.98/BENCHUP-SkillInstall.exe
 

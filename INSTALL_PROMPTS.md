@@ -1,17 +1,40 @@
-# BENCHUP 3.0.98 可复制安装提示词
+# BENCHUP 安装提示词与下载命令
 
-### Windows 客户端 · GitHub
+默认国内入口；下拉切换为 GitHub 后使用对应来源的地址和 SHA。
 
-> 请先读取 https://github.com/frakzhang0/benchup-releases 的当前安装说明，在联网 Windows x64 本机安装 BENCHUP Windows 客户端。读取 https://benchup.cn/api/public/installation/windows/latest ，确认 schema=benchup-component-install.v1、product=windows、version=3.0.98。按 installer.download_url 下载 BENCHUP-Installer.exe，核对 installer.sha256 与大小后再运行；Gitee 同名文件也必须与该清单一致。运行安装器，选择独立程序目录，安装后打开客户端；沿用官网账号、设备授权和贝壳规则。 安装器取得独立编译的应用、CLI 和本产品研究 Agent，逐项核对 SHA-256，每个公开自研资产不超过40 MiB；这不是完整包切片。Python、Node和锁定wheel从官方来源及PyPI获取，首次RAR解压按需获取官方7-Zip，首次论文排版按需安装LaTeX。小exe不代表全部下载量；首次还要下载功能组件、运行时和依赖，展开及缓存可能占GB级磁盘。不下载旧完整基础包，不切回基础包＋差异更新。已有任务先查实际状态并等待停止，不能覆盖执行中的程序，保留原项目和成果。官网密码、验证码和充值由我在官网完成；不要读取或展示密钥。清单尚未切换、版本不符、下载失败或SHA不符时准确报告，不用旧安装器冒充新版。等我指定数据目录与研究目标后再分析，报告真实进度与成果。
+## Windows 客户端 · 国内（Gitee）
 
-### Windows 客户端 · Gitee
+读取 https://benchup.cn/api/public/installation/windows/latest，选择 `installer.download_sources.gitee`，按其中 `download_url` 下载、按 `file_size` 和 `sha256` 核验后运行。等当前任务停止并退出程序后安装，保留用户数据、成果、断点与用量。安装器来源与后续组件来源是不同的：后续应用和研究组件仍按清单从GitHub获取。
 
-> 请先读取 https://gitee.com/castalzhang/bench-up 的当前安装说明，在联网 Windows x64 本机安装 BENCHUP Windows 客户端。读取 https://benchup.cn/api/public/installation/windows/latest ，确认 schema=benchup-component-install.v1、product=windows、version=3.0.98。按 installer.download_url 下载 BENCHUP-Installer.exe，核对 installer.sha256 与大小后再运行；Gitee 同名文件也必须与该清单一致。运行安装器，选择独立程序目录，安装后打开客户端；沿用官网账号、设备授权和贝壳规则。 安装器取得独立编译的应用、CLI 和本产品研究 Agent，逐项核对 SHA-256，每个公开自研资产不超过40 MiB；这不是完整包切片。Python、Node和锁定wheel从官方来源及PyPI获取，首次RAR解压按需获取官方7-Zip，首次论文排版按需安装LaTeX。小exe不代表全部下载量；首次还要下载功能组件、运行时和依赖，展开及缓存可能占GB级磁盘。不下载旧完整基础包，不切回基础包＋差异更新。已有任务先查实际状态并等待停止，不能覆盖执行中的程序，保留原项目和成果。官网密码、验证码和充值由我在官网完成；不要读取或展示密钥。清单尚未切换、版本不符、下载失败或SHA不符时准确报告，不用旧安装器冒充新版。等我指定数据目录与研究目标后再分析，报告真实进度与成果。
+## Windows 客户端 · GitHub
 
-### Agent Skill · GitHub
+读取 https://benchup.cn/api/public/installation/windows/latest，选择 `installer.download_sources.github`，按其中 `download_url` 下载、按 `file_size` 和 `sha256` 核验后运行。等当前任务停止并退出程序后安装，保留用户数据、成果、断点与用量。安装器来源与后续组件来源是不同的：后续应用和研究组件仍按清单从GitHub获取。
 
-> 请先读取 https://github.com/frakzhang0/benchup-releases 的当前安装说明，在联网 Windows x64 本机安装 BENCHUP Agent Skill。读取 https://benchup.cn/api/public/installation/skill/latest ，确认 schema=benchup-component-install.v1、product=skill、version=3.0.98。按 installer.download_url 下载 BENCHUP-SkillInstall.exe，核对 installer.sha256 与大小后再运行；Gitee 同名文件也必须与该清单一致。用 start --session 传本对话 ID 启动，在你的内置网页打开返回的工作台；官网账号＋贝壳，无需 Windows 设备授权。 安装器取得独立编译的应用、CLI 和本产品研究 Agent，逐项核对 SHA-256，每个公开自研资产不超过40 MiB；这不是完整包切片。Python、Node和锁定wheel从官方来源及PyPI获取，首次RAR解压按需获取官方7-Zip，首次论文排版按需安装LaTeX。小exe不代表全部下载量；首次还要下载功能组件、运行时和依赖，展开及缓存可能占GB级磁盘。不下载旧完整基础包，不切回基础包＋差异更新。已有任务先查实际状态并等待停止，不能覆盖执行中的程序，保留原项目和成果。官网密码、验证码和充值由我在官网完成；不要读取或展示密钥。清单尚未切换、版本不符、下载失败或SHA不符时准确报告，不用旧安装器冒充新版。等我指定数据目录与研究目标后再分析，报告真实进度与成果。
+## Agent Skill · 国内下载（Gitee）
 
-### Agent Skill · Gitee
+请从 https://gitee.com/castalzhang/benchup-skill 读取 SKILL.md，在本机安装 BENCHUP Skill（Windows x64）。选择 国内 Gitee 安装入口，从 https://benchup.cn/api/public/installation/skill/latest 获取最新清单，使用 installer.download_sources.gitee 中的下载地址、文件名、大小和 SHA-256，核验后再运行。下面的 PowerShell 命令由你执行，并把最后的会话标识替换为当前对话 ID，不要原样使用占位文字：
 
-> 请先读取 https://gitee.com/castalzhang/benchup-skill 的当前安装说明，在联网 Windows x64 本机安装 BENCHUP Agent Skill。读取 https://benchup.cn/api/public/installation/skill/latest ，确认 schema=benchup-component-install.v1、product=skill、version=3.0.98。按 installer.download_url 下载 BENCHUP-SkillInstall.exe，核对 installer.sha256 与大小后再运行；Gitee 同名文件也必须与该清单一致。用 start --session 传本对话 ID 启动，在你的内置网页打开返回的工作台；官网账号＋贝壳，无需 Windows 设备授权。 安装器取得独立编译的应用、CLI 和本产品研究 Agent，逐项核对 SHA-256，每个公开自研资产不超过40 MiB；这不是完整包切片。Python、Node和锁定wheel从官方来源及PyPI获取，首次RAR解压按需获取官方7-Zip，首次论文排版按需安装LaTeX。小exe不代表全部下载量；首次还要下载功能组件、运行时和依赖，展开及缓存可能占GB级磁盘。不下载旧完整基础包，不切回基础包＋差异更新。已有任务先查实际状态并等待停止，不能覆盖执行中的程序，保留原项目和成果。官网密码、验证码和充值由我在官网完成；不要读取或展示密钥。清单尚未切换、版本不符、下载失败或SHA不符时准确报告，不用旧安装器冒充新版。等我指定数据目录与研究目标后再分析，报告真实进度与成果。
+$benchupRelease = Invoke-RestMethod 'https://benchup.cn/api/public/installation/skill/latest'
+$benchupAsset = $benchupRelease.installer.download_sources.gitee
+if (!$benchupAsset) { throw '所选安装入口暂不可用，请切换下载源' }
+$benchupInstaller = Join-Path $env:TEMP $benchupAsset.file_name
+Invoke-WebRequest $benchupAsset.download_url -OutFile $benchupInstaller
+if ((Get-Item $benchupInstaller).Length -ne $benchupAsset.file_size -or (Get-FileHash $benchupInstaller -Algorithm SHA256).Hash.ToLowerInvariant() -ne $benchupAsset.sha256) { throw '安装器大小或 SHA-256 不一致，停止安装' }
+& $benchupInstaller start --session '<当前对话ID>'
+
+Gitee 与 GitHub 选择的是安装器下载源；编译应用和独立研究组件仍按清单从 GitHub 获取，Python、Node 与依赖从官方来源及 PyPI 获取。无需旧完整基础包，无需预装 Python；LaTeX 首次排版时准备。已有任务先保留并等它停止，不覆盖运行中的程序。请在内置网页打开工作台，指导我在官网登录或注册后返回；科研服务使用官网账号和贝壳。密码和验证码只在官网输入。等我指定数据和目标后再提交研究。
+
+## Agent Skill · GitHub
+
+请从 https://github.com/frakzhang0/benchup-releases 读取 SKILL.md，在本机安装 BENCHUP Skill（Windows x64）。选择 GitHub 安装入口，从 https://benchup.cn/api/public/installation/skill/latest 获取最新清单，使用 installer.download_sources.github 中的下载地址、文件名、大小和 SHA-256，核验后再运行。下面的 PowerShell 命令由你执行，并把最后的会话标识替换为当前对话 ID，不要原样使用占位文字：
+
+$benchupRelease = Invoke-RestMethod 'https://benchup.cn/api/public/installation/skill/latest'
+$benchupAsset = $benchupRelease.installer.download_sources.github
+if (!$benchupAsset) { throw '所选安装入口暂不可用，请切换下载源' }
+$benchupInstaller = Join-Path $env:TEMP $benchupAsset.file_name
+Invoke-WebRequest $benchupAsset.download_url -OutFile $benchupInstaller
+if ((Get-Item $benchupInstaller).Length -ne $benchupAsset.file_size -or (Get-FileHash $benchupInstaller -Algorithm SHA256).Hash.ToLowerInvariant() -ne $benchupAsset.sha256) { throw '安装器大小或 SHA-256 不一致，停止安装' }
+& $benchupInstaller start --session '<当前对话ID>'
+
+Gitee 与 GitHub 选择的是安装器下载源；编译应用和独立研究组件仍按清单从 GitHub 获取，Python、Node 与依赖从官方来源及 PyPI 获取。无需旧完整基础包，无需预装 Python；LaTeX 首次排版时准备。已有任务先保留并等它停止，不覆盖运行中的程序。请在内置网页打开工作台，指导我在官网登录或注册后返回；科研服务使用官网账号和贝壳。密码和验证码只在官网输入。等我指定数据和目标后再提交研究。
+
