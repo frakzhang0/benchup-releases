@@ -1,22 +1,22 @@
 {
   "schema": "benchup-public-small-assets.v3",
   "products": {
-    "windows": "3.0.100",
+    "windows": "3.0.101",
     "skill": "3.0.98"
   },
   "repository": "frakzhang0/benchup-releases",
   "assets": {
     "windows_installer": {
       "file_name": "BENCHUP-Installer.exe",
-      "file_size": 11146862,
-      "sha256": "6d492057b34016bec3a9a40e559b737108d34ebed6b770aa533ba330327d7783",
-      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.100/BENCHUP-Installer.exe"
+      "file_size": 11148245,
+      "sha256": "fb57d7867c342c6a17a6ae2e035f7bf4d78be5f0bd162fc9d9f6ab21e363825f",
+      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.101/BENCHUP-Installer.exe"
     },
     "windows_application": {
-      "file_name": "BENCHUP-WindowsApp-3.0.100.zip",
-      "file_size": 36228834,
-      "sha256": "82cd8e448d7c8c95441082285e65bd1769348678fa2f53f426f64a043c0226d2",
-      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.100/BENCHUP-WindowsApp-3.0.100.zip"
+      "file_name": "BENCHUP-WindowsApp-3.0.101.zip",
+      "file_size": 36226931,
+      "sha256": "7af0d54b0919b481879a877969c9ddd2088174e1c2550056fb7019376f4273d1",
+      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.101/BENCHUP-WindowsApp-3.0.101.zip"
     },
     "native_cli": {
       "file_name": "BENCHUP-CLI-3.0.98.exe.xz",
@@ -25,10 +25,10 @@
       "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.98/BENCHUP-CLI-3.0.98.exe.xz"
     },
     "windows_native_agent": {
-      "file_name": "BENCHUP-WindowsAgent-3.0.100.tar.xz",
-      "file_size": 29597020,
-      "sha256": "7d3d3f8ce3566f42c0a6d5b76c38efe011724d2e0e3a35bc9640ec975eb28f43",
-      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.100/BENCHUP-WindowsAgent-3.0.100.tar.xz"
+      "file_name": "BENCHUP-WindowsAgent-3.0.101.tar.xz",
+      "file_size": 29596988,
+      "sha256": "39c8cd2de56dd6b30e7a77832b828848d00264d0798940fd0241e5781917b731",
+      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.101/BENCHUP-WindowsAgent-3.0.101.tar.xz"
     },
     "skill_installer": {
       "file_name": "BENCHUP-SkillInstall.exe",
@@ -49,16 +49,16 @@
       "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.98/BENCHUP-SkillAgent-3.0.98.tar.xz"
     },
     "windows_native_cli": {
-      "file_name": "BENCHUP-CLI-3.0.100.exe.xz",
-      "file_size": 30898180,
-      "sha256": "74856c04d58ddfa6dd01e465ec882cb777021018d6a534f677d7e63921d5f224",
-      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.100/BENCHUP-CLI-3.0.100.exe.xz"
+      "file_name": "BENCHUP-CLI-3.0.101.exe.xz",
+      "file_size": 30901624,
+      "sha256": "f1a83bfe0fa04e77b2489ae5433d9452c766483acd75338b60abd4ab6908f2e2",
+      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.101/BENCHUP-CLI-3.0.101.exe.xz"
     },
     "windows_gitee_installer": {
-      "file_name": "BENCHUP-Installer-Gitee-3.0.100.exe",
-      "file_size": 9354667,
-      "sha256": "df0160092ebcedffb14f212b5155b926b2d0cd1cde19e6273bf3678346e4147c",
-      "download_url": "https://gitee.com/castalzhang/bench-up/raw/main/downloads/BENCHUP-Installer-Gitee-3.0.100.exe"
+      "file_name": "BENCHUP-Installer-Gitee-3.0.101.exe",
+      "file_size": 9354632,
+      "sha256": "144acb744cd87c3b8f3e1fb47b7645832bc1c51fd931503255d48c79e9dea8de",
+      "download_url": "https://gitee.com/castalzhang/bench-up/raw/main/downloads/BENCHUP-Installer-Gitee-3.0.101.exe"
     },
     "skill_gitee_installer": {
       "file_name": "BENCHUP-SkillInstall.exe",
@@ -71,7 +71,7 @@
     "windows": "https://benchup.cn/api/public/installation/windows/latest",
     "skill": "https://benchup.cn/api/public/installation/skill/latest"
   },
-  "previous_catalog_sha256": "8bc37179048aa964595233a5cb55c416ed3b5ec98517519a8c5eb118e5b90380",
-  "windows_installation_manifest_sha256": "06cfca6dd673457956d9aebe9e80bc90de84f68a283f87a3785f9bf4696f4920",
+  "previous_catalog_sha256": "c8b38cd19c48faca10efb9041a7ef089dc036ee861cb39245edc7fce0f279715",
+  "windows_installation_manifest_sha256": "b518a3a7c4ec4f7a7757afb740a5d63aaaa6dcd9c895ce7123de05a59d7d4ba6",
   "default_download_source": "gitee"
 }
