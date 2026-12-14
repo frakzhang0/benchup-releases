@@ -1,6 +1,6 @@
 # BENCHUP 安装入口
 
-当前：**Windows 3.0.101 · Agent Skill 3.0.102**。默认国内安装入口（Gitee），也可选择 GitHub。公开仓库仅提供小型编译安装器、校验清单、许可和说明，不发布科研源码、密钥、业务数据或完整大包。
+当前：**Windows 3.0.103 · Agent Skill 3.0.104**。默认国内安装入口（Gitee），也可选择 GitHub。公开仓库仅提供小型编译安装器、校验清单、许可和说明，不发布科研源码、密钥、业务数据或完整大包。
 
 | 产品 | 使用方式 | 账号与授权 |
 | --- | --- | --- |
@@ -10,9 +10,9 @@
 ## 下载
 
 - [官网下拉选择下载源](https://benchup.cn/download/) · [Agent 安装说明](https://benchup.cn/skill/)
-- [Windows 国内小安装器（Gitee）](https://gitee.com/castalzhang/bench-up/raw/main/downloads/BENCHUP-Installer-Gitee-3.0.101.exe)
-- [Skill 国内小安装器（Gitee）](https://gitee.com/castalzhang/benchup-skill/raw/main/downloads/3.0.102/BENCHUP-SkillInstall.exe)
-- [Windows GitHub 发行](https://github.com/frakzhang0/benchup-releases/releases/tag/v3.0.101) · [Skill GitHub 发行](https://github.com/frakzhang0/benchup-releases/releases/tag/v3.0.102)
+- [Windows 国内小安装器（Gitee）](https://gitee.com/castalzhang/bench-up/raw/main/downloads/BENCHUP-Installer-Gitee-3.0.103.exe)
+- [Skill 国内小安装器（Gitee）](https://gitee.com/castalzhang/benchup-skill/raw/main/downloads/3.0.104/BENCHUP-SkillInstall.exe)
+- [Windows GitHub 发行](https://github.com/frakzhang0/benchup-releases/releases/tag/v3.0.103) · [Skill GitHub 发行](https://github.com/frakzhang0/benchup-releases/releases/tag/v3.0.104)
 - [两套 Agent 提示词与 PowerShell 命令](INSTALL_PROMPTS.md) · [安装指南](docs/INSTALL.md) · [Skill 用法](SKILL.md)
 
 国内和 GitHub 入口安装相同应用版本。Windows 国内安装器采用紧凑封装（约9.4 MB），其文件名和 SHA 与 GitHub 封装不同，必须按所选来源核验。每个安装入口的实际地址、大小和 SHA 以官网清单的 `installer.download_sources.gitee` / `github` 为准：
@@ -24,7 +24,7 @@ Gitee 选择的是小安装器来源；编译应用和研究组件仍从 GitHub 
 
 ## 已安装用户获取修复
 
-Windows 3.0.101 修复长对话压缩后工具调用与结果错位，保留新指令，恢复时重新从原始记录构造失配的上下文。等当前任务停止并退出程序后，重新下载本版安装器，安装到原程序目录。不要删除 `%LOCALAPPDATA%\BenchUp\data`，保留项目、成果、断点和全部用量。旧安装器内置旧清单，不能当成新版使用。
+Windows 3.0.103 和 Skill 3.0.104 更新了科研任务的结果保存与交接逻辑。等当前任务停止并退出程序后，重新下载本版安装器，安装到原程序目录。不要删除 `%LOCALAPPDATA%\BenchUp\data`，保留项目、成果、断点和全部用量。旧安装器内置旧清单，不能当成新版使用。
 
 公开文件每项均不超过40 MiB，不拆分完整巨型包；完整离线包仅留本地。密码、验证码只在官网输入，不要把密钥写入仓库或提示词。
 
