@@ -1,78 +1,78 @@
 {
   "schema": "benchup-public-small-assets.v3",
   "products": {
-    "windows": "3.0.103",
-    "skill": "3.0.104"
+    "windows": "4.0.3",
+    "skill": "4.0.3"
   },
   "repository": "frakzhang0/benchup-releases",
   "assets": {
     "windows_installer": {
       "file_name": "BENCHUP-Installer.exe",
-      "file_size": 11148585,
-      "sha256": "b9f8417328ba855cacd8a00d77d9bd671660b9a9b4130c940ce68f737fc2f221",
-      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.103/BENCHUP-Installer.exe"
+      "file_size": 11148227,
+      "sha256": "a66869933c02712ce42d7bc7aee4e54ff9dc0a89e5bacc5526ffcced22ee1c4a",
+      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v4.0.3/BENCHUP-Installer.exe"
     },
     "windows_application": {
-      "file_name": "BENCHUP-WindowsApp-3.0.103.zip",
-      "file_size": 36229926,
-      "sha256": "3da8d7a998ae6339ea2e8ae7040cc7be7bd7b2380ce2a2b5ae366c4d8b4674d9",
-      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.103/BENCHUP-WindowsApp-3.0.103.zip"
+      "file_name": "BENCHUP-WindowsApp-4.0.3.zip",
+      "file_size": 34441603,
+      "sha256": "a6883f270b03539839ace3581584cf302ad7067ec46f871a299deb2d09cea3de",
+      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v4.0.3/BENCHUP-WindowsApp-4.0.3.zip"
     },
     "native_cli": {
-      "file_name": "BENCHUP-CLI-3.0.104.exe.xz",
-      "file_size": 30902244,
-      "sha256": "62de7895c99775e9e66a10d6109aa17f24395b9f8971f0d0ffe332b72b1529da",
-      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.104/BENCHUP-CLI-3.0.104.exe.xz"
+      "file_name": "BENCHUP-CLI-4.0.3.exe.xz",
+      "file_size": 30904232,
+      "sha256": "839bf6c4859dc5d76e3f32ca3989c06786ba618e79660a1529ae1a1b08e78aa0",
+      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v4.0.3/BENCHUP-CLI-4.0.3.exe.xz"
     },
     "windows_native_agent": {
-      "file_name": "BENCHUP-WindowsAgent-3.0.103.tar.xz",
-      "file_size": 29607944,
-      "sha256": "8981d9f8f2fbfe356c088156a69cf3dcaa6844b2b6dc2d43d68f226e0129147b",
-      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.103/BENCHUP-WindowsAgent-3.0.103.tar.xz"
+      "file_name": "BENCHUP-WindowsAgent-4.0.3.tar.xz",
+      "file_size": 29488156,
+      "sha256": "e40f9ca24b58d37cc1665d6272ff9e2bc51d946d2993a7b756ea3b022a8e7312",
+      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v4.0.3/BENCHUP-WindowsAgent-4.0.3.tar.xz"
     },
     "skill_installer": {
       "file_name": "BENCHUP-SkillInstall.exe",
-      "file_size": 9213478,
-      "sha256": "a41c77ef39ebd21d4254042638dd1994fea9bccfa9ba6b2490caf863d67e7e09",
-      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.104/BENCHUP-SkillInstall.exe"
+      "file_size": 9211531,
+      "sha256": "83e1d92b934d297432c44e18c6f6911c7ad45407b263095e131db9775eb7805d",
+      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v4.0.3/BENCHUP-SkillInstall.exe"
     },
     "skill_application": {
-      "file_name": "BENCHUP-SkillApp-3.0.104.zip",
-      "file_size": 37078540,
-      "sha256": "f2d67137d328acc941e7faae0e14d45d20f6957b2db2ca33f62d7116463f3d5e",
-      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.104/BENCHUP-SkillApp-3.0.104.zip"
+      "file_name": "BENCHUP-SkillApp-4.0.3.zip",
+      "file_size": 36218605,
+      "sha256": "16850488ca4e67bdf3d58b233efadc84d3da06496a0fe230caa5550f512a7f1c",
+      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v4.0.3/BENCHUP-SkillApp-4.0.3.zip"
     },
     "skill_native_agent": {
-      "file_name": "BENCHUP-SkillAgent-3.0.104.tar.xz",
-      "file_size": 29534924,
-      "sha256": "690cc55e4e3a8b5a80a029c5f3f3d8d1188a895cfdda1a7da7272ab7707faac2",
-      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.104/BENCHUP-SkillAgent-3.0.104.tar.xz"
+      "file_name": "BENCHUP-SkillAgent-4.0.3.tar.xz",
+      "file_size": 29536316,
+      "sha256": "70c9b903a002bd5ed78e73ccb12515ab3974d408c4d33da35b4783e8c2dfaf63",
+      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v4.0.3/BENCHUP-SkillAgent-4.0.3.tar.xz"
     },
     "windows_native_cli": {
-      "file_name": "BENCHUP-CLI-3.0.103.exe.xz",
-      "file_size": 30901624,
-      "sha256": "f1a83bfe0fa04e77b2489ae5433d9452c766483acd75338b60abd4ab6908f2e2",
-      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v3.0.103/BENCHUP-CLI-3.0.103.exe.xz"
+      "file_name": "BENCHUP-CLI-4.0.3.exe.xz",
+      "file_size": 30904232,
+      "sha256": "839bf6c4859dc5d76e3f32ca3989c06786ba618e79660a1529ae1a1b08e78aa0",
+      "download_url": "https://github.com/frakzhang0/benchup-releases/releases/download/v4.0.3/BENCHUP-CLI-4.0.3.exe.xz"
     },
     "windows_gitee_installer": {
-      "file_name": "BENCHUP-Installer-Gitee-3.0.103.exe",
-      "file_size": 9354851,
-      "sha256": "0392fcafcdb1a09071f640f71ab21ae1eaf36e6e5abe002405e14173229e99e8",
-      "download_url": "https://gitee.com/castalzhang/bench-up/raw/main/downloads/BENCHUP-Installer-Gitee-3.0.103.exe"
+      "file_name": "BENCHUP-Installer-Gitee-4.0.3.exe",
+      "file_size": 3984635,
+      "sha256": "f70ba482f00f006de6758d653a5fa7d6ea0fdce5171bd14b204801aafbcbfa20",
+      "download_url": "https://gitee.com/castalzhang/bench-up/raw/main/downloads/BENCHUP-Installer-Gitee-4.0.3.exe"
     },
     "skill_gitee_installer": {
       "file_name": "BENCHUP-SkillInstall.exe",
-      "file_size": 9213478,
-      "sha256": "a41c77ef39ebd21d4254042638dd1994fea9bccfa9ba6b2490caf863d67e7e09",
-      "download_url": "https://gitee.com/castalzhang/benchup-skill/raw/main/downloads/3.0.104/BENCHUP-SkillInstall.exe"
+      "file_size": 9211531,
+      "sha256": "83e1d92b934d297432c44e18c6f6911c7ad45407b263095e131db9775eb7805d",
+      "download_url": "https://gitee.com/castalzhang/benchup-skill/raw/main/downloads/4.0.3/BENCHUP-SkillInstall.exe"
     }
   },
   "component_catalogs": {
     "windows": "https://benchup.cn/api/public/installation/windows/latest",
     "skill": "https://benchup.cn/api/public/installation/skill/latest"
   },
-  "previous_catalog_sha256": "9df7de5588911b2d6e113381123452f04423d2e6cd67df81f8a04d87d7b55ad9",
-  "windows_installation_manifest_sha256": "d9e85f271124804671eff404bab3c356e2eee41674df0b0975607d4bd693ac14",
+  "previous_catalog_sha256": "6f74651e51f23c355791f871d7a26a0b166f107aaa9257f51cc5561ec2c74a5c",
+  "windows_installation_manifest_sha256": "20946f0d8a1d786de969d5912fb7c2d3eb9423f7f2b1beb8da2f7a4aff0d145c",
   "default_download_source": "gitee",
-  "skill_installation_manifest_sha256": "cb407eb2677686a80304849f15ce57d378b0a96b554bc294a67b3d567808b91e"
+  "skill_installation_manifest_sha256": "d0404ae2ff825df7d85c482f0c94fcd12a3f287c33c27e91da707232fc949de0"
 }
